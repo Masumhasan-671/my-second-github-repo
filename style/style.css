@@ -1,0 +1,11 @@
+div{
+    background-color: rgb(21, 21, 183);
+    color: aliceblue;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 20px;
+}
+.m{
+    text-align: center;
+    color: blue;
+}
